@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/nikitaaaa123/LeetcodePractice/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nikitaaaa123/LeetcodePractice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nikitaaaa123/LeetcodePractice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/nikitaaaa123/LeetcodePractice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/nikitaaaa123/LeetcodePractice/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/nikitaaaa123/LeetcodePractice/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/nikitaaaa123/LeetcodePractice/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -501,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3483-unique-3-digit-even-numbers](https://github.com/nikitaaaa123/LeetcodePractice/tree/master/3483-unique-3-digit-even-numbers) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/nikitaaaa123/LeetcodePractice/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/nikitaaaa123/LeetcodePractice/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/nikitaaaa123/LeetcodePractice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/nikitaaaa123/LeetcodePractice/tree/master/3886-sum-of-sortable-integers) |
 ## Union-Find
 |  |
